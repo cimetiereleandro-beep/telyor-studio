@@ -1,0 +1,16 @@
+
+.menu-book{padding-bottom:65px;max-width:1120px}.book-hint{margin:18px 0;color:#745746;font-size:15px}
+.book-leaf{border-top:1px solid #bca58f}.book-leaf:last-child{border-bottom:1px solid #bca58f}
+.book-toggle{width:100%;display:flex;align-items:center;text-align:left;gap:18px;background:transparent;border:0;padding:19px 0;color:var(--ink)}
+.book-number{font:12px monospace;color:#79533f}.book-toggle strong{font:400 clamp(30px,4vw,58px)/1 Georgia,serif;letter-spacing:-.05em}.book-toggle i{margin-left:auto;font:24px Georgia;transition:transform .35s}.book-toggle[aria-expanded=true] i{transform:rotate(45deg)}
+.book-fold{display:grid;grid-template-rows:0fr;opacity:0;transform:perspective(1000px) rotateX(-9deg);transform-origin:top;transition:grid-template-rows .55s cubic-bezier(.2,.7,.2,1),opacity .35s,transform .55s;pointer-events:none}
+.book-leaf.open .book-fold{grid-template-rows:1fr;opacity:1;transform:perspective(1000px) rotateX(0);pointer-events:auto}
+.book-clip{overflow:hidden;min-height:0}.book-spread{display:grid;grid-template-columns:1fr 180px;gap:24px;padding:0 0 24px}.book-photo{width:100%;height:130px;overflow:hidden}.book-photo img{width:100%;height:100%;object-fit:cover}.book-photo figcaption{font-size:11px;color:#745746}
+.book-dish{display:grid;grid-template-columns:1fr auto;gap:4px 12px;padding:12px 0;border-bottom:1px solid #bba78f66}.book-dish h3{font-size:clamp(21px,2.4vw,34px)}.book-dish p{grid-column:1/-1;font-size:15px;line-height:1.55}.book-dish span{font-size:15px;color:var(--wine)}.menu-book>.button{margin-top:24px}
+@media(max-width:600px){.book-spread{grid-template-columns:1fr}.book-photo{height:150px;max-width:280px}.book-spread aside{order:-1}}
+@media(prefers-reduced-motion:reduce){.book-fold,.book-toggle i{transition:none}}
+
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:menu-out .25s ease both}::view-transition-new(root){animation:menu-in .45s ease both}
+@keyframes menu-out{to{opacity:0}}@keyframes menu-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){::view-transition-old(root),::view-transition-new(root){animation:none}}

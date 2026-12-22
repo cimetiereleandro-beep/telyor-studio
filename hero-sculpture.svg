@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 560">
+<defs>
+<linearGradient id="face" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#161717"/><stop offset=".24" stop-color="#535450"/><stop offset=".38" stop-color="#252624"/><stop offset=".7" stop-color="#111212"/><stop offset="1" stop-color="#41423e"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#242523"/><stop offset=".5" stop-color="#888a82"/><stop offset="1" stop-color="#181918"/></linearGradient>
+<filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="13"/></filter>
+</defs>
+<g transform="translate(0 18)" fill="#000" opacity=".8" filter="url(#shadow)"><path d="M0 315L310 15 600 15 290 315Z M90 495L395 190 600 190 300 495Z"/></g>
+<path d="M0 315L310 15 600 15 290 315Z" fill="url(#face)" stroke="url(#edge)" stroke-width="2"/>
+<path d="M0 315H290V335H0Z" fill="#222321"/><path d="M290 315L600 15V35L290 335Z" fill="#121313" stroke="#42433f"/>
+<path d="M0 530L305 225H550L245 530Z" fill="url(#face)" stroke="url(#edge)" stroke-width="2"/>
+<path d="M0 530H245V550H0Z" fill="#222321"/><path d="M245 530L550 225V245L245 550Z" fill="#121313" stroke="#42433f"/>
+<g fill="none" stroke="#a3a59b" stroke-width=".7" opacity=".19">
+<path d="M310.0 18.0H600.0"/><path d="M302.0 25.7H592.0"/><path d="M294.0 33.4H584.0"/><path d="M286.0 41.1H576.0"/><path d="M278.0 48.8H568.0"/><path d="M270.0 56.5H560.0"/><path d="M262.0 64.2H552.0"/><path d="M254.0 71.9H544.0"/><path d="M246.0 79.6H536.0"/><path d="M238.0 87.3H528.0"/><path d="M230.0 95.0H520.0"/><path d="M222.0 102.7H512.0"/><path d="M214.0 110.4H504.0"/><path d="M206.0 118.1H496.0"/><path d="M198.0 125.8H488.0"/><path d="M190.0 133.5H480.0"/><path d="M182.0 141.2H472.0"/><path d="M174.0 148.9H464.0"/><path d="M166.0 156.6H456.0"/><path d="M158.0 164.3H448.0"/><path d="M150.0 172.0H440.0"/><path d="M142.0 179.7H432.0"/><path d="M134.0 187.4H424.0"/><path d="M126.0 195.1H416.0"/><path d="M118.0 202.8H408.0"/><path d="M110.0 210.5H400.0"/><path d="M102.0 218.2H392.0"/><path d="M94.0 225.9H384.0"/><path d="M86.0 233.6H376.0"/><path d="M78.0 241.3H368.0"/><path d="M70.0 249.0H360.0"/><path d="M62.0 256.7H352.0"/><path d="M54.0 264.4H344.0"/><path d="M46.0 272.1H336.0"/><path d="M38.0 279.8H328.0"/><path d="M30.0 287.5H320.0"/><path d="M22.0 295.2H312.0"/><path d="M14.0 302.9H304.0"/></g></svg>

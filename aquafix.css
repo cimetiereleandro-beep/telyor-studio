@@ -1,0 +1,30 @@
+.aqua{--paper:#f0f5f8;--ink:#122b40;--accent:#0076a8;--on-accent:#fff;--line:#b8cbd5;--review-bg:#dbeaf2;--serif:Arial,sans-serif;--pad:clamp(22px,6vw,105px);--field-bg:#fff}
+.aqua h1,.aqua h2,.aqua h3{font-family:Arial,sans-serif;line-height:1.04;letter-spacing:-.055em;font-weight:700}
+.aqua h1{font-size:clamp(50px,6.6vw,105px);margin:18px 0}.aqua h2{font-size:clamp(36px,4.7vw,74px);margin:12px 0 20px}.aqua h3{font-size:clamp(23px,2.1vw,34px)}
+.aqua-header{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:14px;background:#10293e;color:#f1f8fc}
+.aqua-brand{display:flex;align-items:center;gap:9px;font:700 clamp(28px,3vw,46px)/1 Arial;letter-spacing:-.07em}.aqua-brand svg{width:37px;height:42px;color:#67d4ff}.aqua-brand small{display:block;font:600 10px/1.5 Arial;letter-spacing:.13em;text-transform:uppercase;margin-top:3px}
+.aqua .action{border-radius:4px}.aqua-header .action{border-color:#52bfea;background:#0876a3;color:white;font-size:14px}
+.aqua-hero{background:#10293e;color:#f1f8fc}.aqua-hero-grid{display:grid;grid-template-columns:1fr .9fr;gap:clamp(26px,5vw,85px);align-items:center;padding-block:clamp(36px,5vw,85px)}
+.aqua-hero-copy .eyebrow,.aqua-method .eyebrow,.aqua-diagnostic .eyebrow{color:#77d1f4}.aqua-hero-copy p{font-size:clamp(16px,1.4vw,23px);color:#c6d9e4;max-width:560px}
+.aqua-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.aqua-actions .secondary{border-color:#6b95a9;color:#e3f3fb}
+.aqua-hero-photo{height:clamp(320px,34vw,580px);overflow:hidden;position:relative;border:1px solid #477087;clip-path:polygon(0 0,100% 0,100% 88%,88% 100%,0 100%)}
+.aqua-hero-photo img{width:100%;height:100%;animation:aqua-in .9s ease both}.aqua-hero-photo:after{content:"";position:absolute;inset:auto 0 0 0;height:4px;background:#38c4ff}
+@keyframes aqua-in{from{transform:scale(1.035);opacity:.7}to{transform:none;opacity:1}}
+.aqua-quick{background:#c9e8f5;border-bottom:1px solid #9abfcf}.aqua-quick-grid{display:grid;grid-template-columns:repeat(3,1fr)}
+.aqua-quick a{padding:18px 15px;border-right:1px solid #9abfcf;font-weight:700;display:flex;align-items:center;gap:12px}.aqua-quick a:last-child{border:0}.aqua-quick a:hover{background:#b4dce9}.aqua-quick span,.aqua-steps span{font-size:12px;letter-spacing:.1em;color:#006187}
+.aqua-service-grid{display:grid;grid-template-columns:.55fr 1.45fr;gap:clamp(18px,3vw,48px)}
+.aqua-service-tabs{display:flex;flex-direction:column;gap:8px}.aqua-service-tabs button{display:flex;align-items:center;gap:12px;text-align:left;background:#e1ebf0;border:1px solid var(--line);padding:16px;font-weight:700}
+.aqua-service-tabs button[aria-selected=true]{background:#123a54;color:white;border-color:#123a54}.aqua-service-tabs span{font-size:11px;opacity:.8}
+.aqua-service-panel{display:grid;grid-template-columns:.9fr 1fr;border:1px solid var(--line);background:#fff;min-height:290px}
+.aqua-service-panel img{width:100%;height:100%;max-height:430px;object-fit:cover}.aqua-service-panel>div{padding:clamp(20px,3vw,44px)}.aqua-service-panel p{margin:12px 0}.aqua-service-panel ul{padding-left:18px;font-size:14px}.aqua-service-panel .text-link{display:inline-block;margin-top:8px}
+.aqua-method,.aqua-diagnostic{background:#153348;color:#edf8fd}.aqua-steps,.aqua-reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.aqua-steps article{border-top:2px solid #53bde7;background:#1d4058;padding:clamp(18px,2.6vw,40px)}.aqua-steps span{color:#8edbff}.aqua-steps h3{margin:14px 0 10px}
+.aqua-story,.diagnostic-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(24px,5vw,85px);align-items:center}
+.aqua-story figure{height:clamp(300px,38vw,600px);overflow:hidden;clip-path:polygon(0 0,90% 0,100% 10%,100% 100%,0 100%)}.aqua-story img{width:100%;height:100%;object-position:center 35%}
+.aqua-team{margin-top:20px}.aqua-team article{border-top:1px solid var(--line);padding:12px 0}.aqua-team h3{font-size:20px;letter-spacing:-.03em}.aqua-team p{font-size:14px}
+.diagnostic-grid{grid-template-columns:1fr 1fr;align-items:start}.aqua-diagnostic form{padding:clamp(18px,3vw,42px);background:#e8f3f8;color:#153348;--line:#adc4d0;--ink:#153348}
+.diagnostic-summary{border-top:1px solid var(--line);margin:16px 0;padding-top:12px}.aqua-diagnostic .action{width:100%}
+.aqua-reviews article{padding:clamp(20px,2.7vw,42px);border:1px solid var(--line);border-top:3px solid #168bb9;background:#fff}.aqua-reviews blockquote{margin:0 0 18px;font-size:clamp(18px,1.7vw,27px);line-height:1.35;font-weight:600;letter-spacing:-.035em}.aqua-reviews cite{font-size:13px;font-style:normal}
+.aqua .site-footer{background:#10293e;color:#edf8fd}
+@media(max-width:850px){.aqua-service-panel{grid-template-columns:1fr}.aqua-service-panel img{height:220px}}
+@media(max-width:720px){.aqua-header>.desktop-nav,.aqua-header>.action{display:none}.aqua-hero-grid,.aqua-service-grid,.aqua-story,.diagnostic-grid,.aqua-steps,.aqua-reviews{grid-template-columns:1fr}.aqua-hero-photo{height:260px}.aqua-quick a{padding:12px 4px;gap:4px;font-size:12px}.aqua-service-tabs{flex-direction:row;flex-wrap:wrap}.aqua-service-tabs button{padding:10px;flex:1}.aqua-story figure{height:300px}}

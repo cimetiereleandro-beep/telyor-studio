@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 390" fill="none">
+<defs>
+ <linearGradient id="metal" x1="0" y1="0" x2=".22" y2="1"><stop stop-color="#b9eaff"/><stop offset=".23" stop-color="#79c8ef"/><stop offset=".5" stop-color="#368cb9"/><stop offset=".72" stop-color="#17648e"/><stop offset=".9" stop-color="#0e466a"/><stop offset="1" stop-color="#72bce0"/></linearGradient>
+ <linearGradient id="ring" x2=".8" y2="1"><stop stop-color="#e0f6ff"/><stop offset=".35" stop-color="#8ecae5"/><stop offset=".7" stop-color="#277da6"/><stop offset="1" stop-color="#0d3d5a"/></linearGradient>
+ <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" stroke="#77abc8" stroke-opacity=".16"/></pattern>
+ <g id="main"><path d="M65 269 209 186 Q224 177 224 160V121 Q224 106 240 97L322 49 Q335 42 349 50L515 146 Q530 155 530 172V226"/></g>
+ <g id="branch"><path d="M224 159 371 244 Q384 252 398 244L468 204 Q479 198 479 184V155"/></g>
+ <g id="cross"><path d="M118 239 186 279 Q200 287 214 279L298 231 Q310 224 310 210V173"/></g>
+ <g id="couple"><rect x="-7" y="-19" width="14" height="38" rx="3" fill="url(#ring)" stroke="#0c3954" stroke-width="1.5"/><path d="M-3-16V16M4-16V16" stroke="#bce9fc" stroke-opacity=".8" stroke-width="1.3"/></g>
+</defs>
+<path fill="url(#grid)" d="M0 0h600v390H0z"/>
+<g stroke="#75accb" stroke-opacity=".42" stroke-width="1">
+ <path d="M30 304 355 116 567 239M30 304l215 124M355 116V74M567 239v-41M44 325 246 442" stroke-dasharray="4 6"/>
+ <path d="M61 320 219 229M60 312l4 15M215 222l7 14M363 23 545 128M361 17l-5 12M540 133l8-13M558 156v79M551 157h14M551 235h14"/>
+ <circle cx="224" cy="158" r="31" stroke-dasharray="3 5"/><circle cx="385" cy="249" r="28" stroke-dasharray="3 5"/>
+</g>
+<g stroke-linecap="round" stroke-linejoin="round">
+ <g stroke="#09283c" stroke-width="34" transform="translate(0 10)" opacity=".8"><use href="#main"/><use href="#branch"/><use href="#cross"/></g>
+ <g stroke="#0b3550" stroke-width="32"><use href="#main"/><use href="#branch"/><use href="#cross"/></g>
+ <g stroke="url(#metal)" stroke-width="27"><use href="#main"/><use href="#branch"/><use href="#cross"/></g>
+ <g stroke="#bdeaff" stroke-opacity=".62" stroke-width="4" transform="translate(0 -7)"><use href="#main"/><use href="#branch"/><use href="#cross"/></g>
+ <g stroke="#a8e3ff" stroke-width="1.5" stroke-dasharray="5 8" opacity=".8"><use href="#main"/><use href="#branch"/><use href="#cross"/></g>
+</g>
+<g>
+ <use href="#couple" transform="translate(103 247) rotate(-30)"/>
+ <use href="#couple" transform="translate(223 132) rotate(90)"/>
+ <use href="#couple" transform="translate(283 72) rotate(-30)"/>
+ <use href="#couple" transform="translate(444 105) rotate(30)"/>
+ <use href="#couple" transform="translate(530 201) rotate(90)"/>
+ <use href="#couple" transform="translate(321 215) rotate(30)"/>
+ <use href="#couple" transform="translate(431 225) rotate(-30)"/>
+ <use href="#couple" transform="translate(176 273) rotate(30)"/>
+ <use href="#couple" transform="translate(265 250) rotate(-30)"/>
+</g>
+<g transform="translate(350 214)">
+ <path d="M-10 0v-31q10-8 20 0V0q-10 7-20 0" fill="url(#ring)" stroke="#103d57" stroke-width="2"/>
+ <path d="M-5-32v-14h10v14" fill="#6fbadd" stroke="#164e6b" stroke-width="2"/>
+ <ellipse cy="-46" rx="25" ry="12" fill="#103b55" stroke="#81d3f4" stroke-width="4"/>
+ <path d="M-21-46h42M0-57v22M-15-54l30 16M-15-38l30-16" stroke="#77c8ed" stroke-width="3"/>
+ <ellipse cy="-46" rx="5" ry="3" fill="#d2f3ff"/>
+</g>
+<g stroke="#95c7df" stroke-width="1.3" opacity=".7"><path d="M28 34h27M28 34v27M572 329v27h-27M28 349v-17M28 349h20"/></g>
+</svg>

@@ -1,0 +1,29 @@
+@view-transition { navigation: auto; }
+:root { --motion-ease: cubic-bezier(.19,1,.22,1); }
+[data-motion-state="pending"] { opacity: 0; }
+[data-motion-state="shown"] { animation-duration: .78s; animation-timing-function: var(--motion-ease); animation-fill-mode: both; }
+[data-motion="rise"][data-motion-state="shown"] { animation-name: motion-rise; }
+[data-motion="float"][data-motion-state="shown"] { animation-name: motion-float; }
+[data-motion="curtain"][data-motion-state="shown"] { animation-name: motion-curtain; }
+[data-motion="focus"][data-motion-state="shown"] { animation-name: motion-focus; }
+[data-motion="side"][data-motion-state="shown"] { animation-name: motion-side; --side: 18px; }
+[data-motion-side="left"] { --side: -18px !important; }
+@keyframes motion-rise { from { opacity:0; translate:0 24px; } to { opacity:1; translate:0 0; } }
+@keyframes motion-float { from { opacity:0; translate:0 12px; scale:.985; } to { opacity:1; translate:0 0; scale:1; } }
+@keyframes motion-curtain { from { opacity:.25; clip-path:inset(0 100% 0 0); } to { opacity:1; clip-path:inset(0 0 0 0); } }
+@keyframes motion-focus { from { opacity:0; scale:.96; filter:blur(4px); } to { opacity:1; scale:1; filter:blur(0); } }
+@keyframes motion-side { from { opacity:0; translate:var(--side,18px) 0; } to { opacity:1; translate:0 0; } }
+.motion-pulse { position:fixed; z-index:9999; width:24px; height:24px; border:1px solid currentColor; color:#b49b77; border-radius:50%; pointer-events:none; }
+button, .button, .pill, .aq-btn, .text-action { transition: transform .18s ease, background-color .2s ease, color .2s ease, border-color .2s ease; }
+button:active:not(:disabled), .button:active, .pill:active, .aq-btn:active { transform:scale(.97); }
+::view-transition-group(root) { animation-duration:.48s; animation-timing-function:var(--motion-ease); }
+::view-transition-old(root) { animation: motion-page-out .3s ease both; }
+::view-transition-new(root) { animation: motion-page-in .48s var(--motion-ease) both; }
+@keyframes motion-page-out { to { opacity:0; transform:translateY(-5px); } }
+@keyframes motion-page-in { from { opacity:0; transform:translateY(12px); } to { opacity:1; transform:none; } }
+@media (prefers-reduced-motion:reduce) {
+ [data-motion-state] { opacity:1!important; animation:none!important; translate:none!important; scale:none!important; clip-path:none!important; filter:none!important; }
+ .motion-pulse { display:none!important; }
+ ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation:none!important; }
+}
+[data-motion-state="pending"]:focus-within { opacity:1; }

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+<defs><filter id="s" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur stdDeviation="13"/></filter><pattern id="grain" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="3" r=".65" fill="#806b53" opacity=".18"/></pattern></defs>
+<rect width="800" height="520" fill="#d9c8ac"/><rect width="800" height="520" fill="url(#grain)"/>
+<path d="M0 395L800 180V520H0Z" fill="#c6b397" opacity=".65"/>
+<g transform="translate(78 63) rotate(-8 200 200)">
+<rect x="14" y="18" width="330" height="400" rx="3" fill="#554330" opacity=".28" filter="url(#s)"/>
+<rect width="330" height="400" rx="2" fill="#f3e8d2"/>
+<rect x="14" y="14" width="302" height="372" fill="none" stroke="#775638" stroke-width="1"/>
+<g fill="#553b28" text-anchor="middle"><text x="165" y="54" font-family="Arial,sans-serif" font-size="10" letter-spacing="3">CAFÉ INDÉPENDANT</text>
+<text x="165" y="127" font-family="Georgia,serif" font-size="43" font-style="italic">Maison</text>
+<text x="165" y="171" font-family="Georgia,serif" font-size="48">Auguste</text></g>
+<g stroke="#775638" fill="none"><path d="M72 193h186M72 340h186"/><ellipse cx="165" cy="254" rx="37" ry="48" transform="rotate(32 165 254)" stroke-width="2"/><path d="M185 215q-32 31-37 81M147 215q-27 31-18 58"/></g>
+<text x="165" y="363" fill="#775638" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" letter-spacing="3">CARTE DU CAFÉ</text>
+</g>
+<g transform="translate(469 124) rotate(12 120 150)">
+<rect x="8" y="18" width="225" height="286" fill="#4a3724" opacity=".3" filter="url(#s)"/>
+<path d="M0 18L15 0H218L232 18V275L217 289H12L0 275Z" fill="#67462f"/>
+<path d="M0 18H232V45H0Z" fill="#805a3b"/><path d="M17 49h198v204H17Z" fill="#e9d8b8"/>
+<g fill="#573923" text-anchor="middle"><text x="116" y="104" font-family="Georgia,serif" font-style="italic" font-size="31">Maison</text><text x="116" y="139" font-family="Georgia,serif" font-size="35">Auguste</text><text x="116" y="208" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">CAFÉ EN GRAINS</text></g>
+<path d="M51 157h130" stroke="#76573d"/>
+</g></svg>

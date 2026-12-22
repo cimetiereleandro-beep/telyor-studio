@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+<defs><filter id="s" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur stdDeviation="12"/></filter><pattern id="p" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 12L12 0" stroke="#73796f" opacity=".15"/></pattern></defs>
+<rect width="800" height="520" fill="#c8c9bd"/><path d="M0 413L800 162V520H0Z" fill="#b6b8aa"/>
+<g transform="translate(48 69) rotate(-3 290 185)">
+<rect x="8" y="17" width="573" height="362" rx="4" fill="#33362c" opacity=".3" filter="url(#s)"/>
+<rect width="573" height="362" rx="4" fill="#f6f3eb"/><path d="M0 35h573" stroke="#c8c6bc"/>
+<text x="16" y="24" font-family="Georgia,serif" font-size="17" fill="#282b24">Atelier Nova</text>
+<text x="356" y="23" font-family="Arial" font-size="8" fill="#41443b">STUDIO　　 SERVICES　　 CONTACT</text>
+<g transform="translate(15 49)"><rect width="543" height="242" fill="#b0b2a1"/>
+<path d="M0 194L182 87L344 146L543 56V242H0Z" fill="#929681"/>
+<path d="M83 171L247 73L392 118L229 216Z" fill="#e0dac9"/>
+<path d="M83 171L229 216V242L83 198Z" fill="#a29c87"/>
+<path d="M229 216L392 118V146L229 242Z" fill="#c5bda9"/>
+<path d="M122 171L242 101L330 129L211 199Z" fill="#797e6e"/>
+<path d="M122 171L211 199V209L122 182Z" fill="#595e50"/>
+<path d="M0 0h543v242H0Z" fill="url(#p)"/>
+<text x="17" y="38" font-family="Georgia,serif" font-size="24" fill="#252922">Espaces habités</text>
+</g><text x="17" y="319" font-family="Georgia,serif" font-size="17" fill="#33372e">Une approche sensible de l’espace.</text>
+<path d="M17 336h280m-280 7h215" stroke="#aaa99d"/>
+</g>
+<g transform="translate(590 163) rotate(7 70 135)"><rect x="5" y="9" width="140" height="280" rx="14" fill="#36382e" opacity=".3" filter="url(#s)"/><rect width="140" height="280" rx="14" fill="#282b25"/><rect x="5" y="5" width="130" height="270" rx="10" fill="#f5f2e9"/><text x="13" y="26" font-family="Georgia" font-size="13" fill="#292d25">Atelier Nova</text><rect x="12" y="38" width="116" height="130" fill="#a4a894"/><path d="M12 128l58-65 58 22v83H12Z" fill="#d6ceba"/><path d="M12 128l58-65 58 22-62 62Z" fill="#818574"/><text x="12" y="193" font-family="Georgia" font-size="14" fill="#292d25">Espaces habités</text><path d="M12 207h100m-100 7h87m-87 7h95" stroke="#b1afa1"/></g>
+</svg>
