@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 340" fill="none">
+<defs>
+ <linearGradient id="coat" x1="58" y1="225" x2="263" y2="340" gradientUnits="userSpaceOnUse"><stop stop-color="#487d79"/><stop offset="1" stop-color="#173f46"/></linearGradient>
+ <linearGradient id="skin" x1="112" y1="88" x2="205" y2="218" gradientUnits="userSpaceOnUse"><stop stop-color="#f2bc91"/><stop offset=".62" stop-color="#d89470"/><stop offset="1" stop-color="#b97055"/></linearGradient>
+ <linearGradient id="cap" x1="105" y1="45" x2="211" y2="119" gradientUnits="userSpaceOnUse"><stop stop-color="#6f9e94"/><stop offset="1" stop-color="#285b59"/></linearGradient>
+ <linearGradient id="bib" x1="108" y1="236" x2="207" y2="340" gradientUnits="userSpaceOnUse"><stop stop-color="#203b43"/><stop offset="1" stop-color="#112a34"/></linearGradient>
+</defs>
+<!-- shoulders and work jacket -->
+<path d="M25 340l7-43c5-30 27-48 61-61l38-14h57l39 14c35 13 54 32 61 61l8 43z" fill="url(#coat)"/>
+<path d="M47 340l8-40c3-14 8-24 17-34m200 74-8-40c-3-14-8-24-17-34" stroke="#81aaa0" stroke-opacity=".5" stroke-width="2"/>
+<path d="M126 195l-3 36-20 12 27 31 30 9 31-10 26-30-20-12-5-36z" fill="url(#skin)"/>
+<path d="M126 202c17 18 42 23 67 5l2 13c-22 16-47 15-70-1z" fill="#a85f4e" opacity=".58"/>
+<path d="M119 226l-25 12 20 34 31-25-23-18m77-3 25 12-20 34-31-25 23-18" fill="#80a89c" stroke="#315f5b" stroke-width="2"/>
+<path d="M94 237l16-7 23 66-15 7zm132 0-16-7-23 66 15 7z" fill="url(#bib)" stroke="#648c84" stroke-width="1.5"/>
+<path d="M114 280q46 12 92 0l17 60H97z" fill="url(#bib)"/>
+<path d="M131 301h58v27q-29 10-58 0z" fill="#2c5054" stroke="#77958a" stroke-width="1.5"/>
+<path d="M139 307h42" stroke="#91aaa0" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="119" cy="279" r="4" fill="#d99868"/><circle cx="201" cy="279" r="4" fill="#d99868"/>
+<!-- ears and hair -->
+<path d="M104 137c-18-8-23 7-14 23 4 7 11 10 18 8m107-31c18-8 23 7 14 23-4 7-11 10-18 8" fill="#d18b68" stroke="#ad6b53" stroke-width="2"/>
+<path d="M94 130c-1-48 21-76 65-77 48-1 75 29 69 83l-12 30-113-2z" fill="#3e302c"/>
+<!-- face -->
+<path d="M105 111c3-33 24-49 55-49 34 0 56 21 59 52l-4 49c-2 23-17 42-38 51-12 5-23 5-35 0-22-9-35-29-38-51z" fill="url(#skin)"/>
+<path d="M106 119c7-8 11-17 12-29 13 10 34 8 45-3 15 14 32 17 51 18l3 23 9-14c1-32-17-54-43-64-30-12-63 2-79 22-12 15-16 31-13 48l10 14z" fill="#47342e"/>
+<path d="M111 104c10-20 26-34 46-39m-22 29c13-2 25-8 33-16m15 6c9 7 17 11 27 13" stroke="#715047" stroke-width="2" stroke-linecap="round"/>
+<!-- brows and eyes -->
+<path d="M119 134q10-7 22-2m37 0q12-6 23 2" stroke="#654537" stroke-width="4" stroke-linecap="round"/>
+<path d="M119 145q10-8 22 0-11 7-22 0zm59 0q11-8 23 0-11 7-23 0z" fill="#f3d9bd"/>
+<ellipse cx="132" cy="145" rx="4" ry="5" fill="#293d38"/><ellipse cx="189" cy="145" rx="4" ry="5" fill="#293d38"/>
+<circle cx="133" cy="143" r="1.2" fill="#fff3dc"/><circle cx="190" cy="143" r="1.2" fill="#fff3dc"/>
+<path d="M158 144l-5 18q5 5 12 1" stroke="#ad6952" stroke-width="2" stroke-linecap="round"/>
+<path d="M141 179q19 15 38 0-5 16-19 17-14-1-19-17z" fill="#874b43"/>
+<path d="M144 181q16 9 32 0l-3 5q-13 6-26 0z" fill="#f6ddc4"/>
+<path d="M118 165l12 3m60 0 12-3" stroke="#c27b61" stroke-width="3" stroke-linecap="round" opacity=".65"/>
+<!-- work cap -->
+<path d="M96 105c-2-34 18-61 55-67 41-7 68 18 73 55l-5 17-118 6z" fill="url(#cap)" stroke="#244d4e" stroke-width="2"/>
+<path d="M154 39c-14 12-22 30-23 53m29-54c16 10 26 26 31 48" stroke="#a1bcb0" stroke-opacity=".6" stroke-width="2"/>
+<path d="M94 104c35-13 91-21 127-13l18 11c-8 7-22 9-34 7-35-6-75-3-108 10z" fill="#254f50" stroke="#1b4144" stroke-width="2"/>
+<path d="M143 72l11-12 11 12-11 13z" fill="#dba074"/><path d="M148 72l6-6 6 6-6 7z" fill="#386362"/>
+</svg>
